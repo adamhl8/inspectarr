@@ -32,30 +32,30 @@
     "prepare": "bask prepare"
   },
   "dependencies": {
-    "@optique/core": "^1.3.6",
-    "@optique/run": "^1.3.6",
-    "es-toolkit": "^1.53.0",
-    "filterql": "^3.0.5",
-    "ky": "^2.2.0",
+    "@optique/core": "^1.4.0",
+    "@optique/run": "^1.4.0",
+    "es-toolkit": "^1.54.0",
+    "filterql": "^3.1.0",
+    "ky": "^2.3.0",
     "tablemark": "4.1.0",
-    "ts-explicit-errors": "^5.0.0",
-    "ts-extras": "^1.3.0"
+    "ts-explicit-errors": "^5.0.1",
+    "ts-extras": "^3.0.2"
   },
   "devDependencies": {
-    "@adamhl8/bask": "^0.6.0",
-    "@adamhl8/configs": "^3.4.1",
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@types/bun": "^1.4.4",
-    "knip": "^6.43.0",
+    "@adamhl8/bask": "^0.9.0",
+    "@adamhl8/configs": "^4.3.1",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@types/bun": "^1.4.5",
+    "knip": "^6.56.2",
     "markdown-toc": "^1.2.0",
-    "oxfmt": "^0.74.0",
-    "oxlint": "^1.89.0",
-    "oxlint-tsgolint": "^7.0.2005",
-    "release-it": "^21.1.1",
-    "release-it-git-cliff": "^0.2.0",
-    "type-fest": "^5.10.0",
-    "typescript": "^7.0.2"
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "release-it": "^21.3.0",
+    "release-it-git-cliff": "^0.2.1",
+    "type-fest": "^6.0.3",
+    "typescript": "^7.1.2"
   },
   "engines": {
     "bun": ">=1.4"
